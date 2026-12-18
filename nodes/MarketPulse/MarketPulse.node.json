@@ -1,0 +1,11 @@
+{
+	"node": "n8n-nodes-marketpulse.marketPulse",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Data & Storage", "Analytics"],
+	"resources": {
+		"primaryDocumentation": [
+			{ "url": "https://github.com/ahguldas-byte/n8n-nodes-marketpulse#readme" }
+		]
+	}
+}
